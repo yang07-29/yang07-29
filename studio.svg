@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 325" role="img" aria-labelledby="title description">
+<title id="title">Yang's Audio Studio</title><desc id="description">Cream studio banner with burnt-orange hand-drawn headphones and cassette stickers</desc>
+<defs><pattern id="paper" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.1" fill="#a85237" opacity=".16"/></pattern></defs>
+<rect width="1000" height="325" rx="28" fill="#fff4e3"/><rect x="14" y="14" width="972" height="297" rx="20" fill="url(#paper)" stroke="#e6bca5" stroke-width="2"/>
+<g font-family="system-ui, sans-serif"><rect x="63" y="56" width="218" height="31" rx="15" fill="#f5d9c7"/><circle cx="80" cy="71" r="4.5" fill="#ad3d29"/><text x="94" y="76" font-size="13" font-weight="700" letter-spacing="2.2" fill="#8b3828">PERSONAL WORKBENCH</text>
+<text x="59" y="163" font-size="63" letter-spacing="-2.1" font-weight="780" fill="#37271f">Yang's Audio Studio</text>
+<text x="65" y="213" font-size="22" fill="#755245">Speech recognition · Audio enhancement</text>
+<text x="65" y="270" font-size="13" letter-spacing="2.1" fill="#8b3828">BUILD / LISTEN / COMPARE</text></g>
+<path d="M420 263h42l7-13 8 29 8-47 9 52 9-34 8 19 7-6h38" fill="none" stroke="#c34b32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(760 53) rotate(10)"><path d="M-14 88C-35-15 139-27 150 78l-11 42-36 8-30-15-31 19-39-6z" fill="#fffcf3" stroke="#dfad93" stroke-width="2"/><path d="M12 78C5 5 107-1 117 74M20 76C18 22 91 10 109 74" fill="none" stroke="#473027" stroke-width="5" stroke-linecap="round"/><rect x="1" y="71" width="26" height="38" rx="9" fill="#c9523a" stroke="#473027" stroke-width="3"/><rect x="105" y="68" width="27" height="39" rx="9" fill="#c9523a" stroke="#473027" stroke-width="3"/><path d="M119 108c-3 12-13 16-25 15" fill="none" stroke="#473027" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(708 199) rotate(-10)"><rect x="-9" y="-11" width="189" height="92" rx="20" fill="#fffdf5" stroke="#dfad93" stroke-width="2"/><rect width="171" height="70" rx="13" fill="#c9523a" stroke="#473027" stroke-width="4"/><rect x="16" y="15" width="139" height="29" rx="12" fill="#fff1d9" stroke="#473027" stroke-width="3"/><path d="M59 29h55M54 67l10-15h44l11 15" fill="none" stroke="#473027" stroke-width="3"/><circle cx="44" cy="29.5" r="9" fill="#fff1d9" stroke="#473027" stroke-width="3"/><circle cx="128" cy="29.5" r="9" fill="#fff1d9" stroke="#473027" stroke-width="3"/></g>
+<path d="M697 82v26m-13-13h26m-34 27v12m-6-6h12m238 79v24m-12-12h24" fill="none" stroke="#b84730" stroke-width="3" stroke-linecap="round"/>
+</svg>
