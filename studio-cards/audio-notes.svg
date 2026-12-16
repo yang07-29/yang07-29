@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="title">
+<title id="title">Audio Learning Lab</title>
+<rect x="3" y="3" width="994" height="189" rx="33" fill="#fff6dc" stroke="#aa762d" stroke-width="4"/>
+<rect x="16" y="16" width="968" height="163" rx="15" fill="none" stroke="#d9bb75" stroke-width="2" stroke-dasharray="2 9"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="52" fill="#694918" font-size="20" letter-spacing="2" font-weight="700">05 / STUDY SITE</text>
+<text x="40" y="107" fill="#35271f" font-size="48" font-weight="750">Audio Learning Lab</text>
+<rect x="42" y="126" width="430" height="33" rx="16" fill="#f8e7b4"/>
+<text x="58" y="150" fill="#694918" font-size="20" letter-spacing="1.1" font-weight="700">OPEN THE LEARNING SITE  &#x2197;</text>
+</g>
+<g stroke="#aa762d" opacity=".45" stroke-width="2"><path d="M672 73h78m-78 14h78m-78 14h78m-78 14h78"/><path stroke-width="4" d="M701 92v24m18-39v23"/><ellipse cx="695" cy="118" rx="6" ry="4" fill="#aa762d"/><ellipse cx="713" cy="102" rx="6" ry="4" fill="#aa762d"/></g>
+<rect x="780" y="31" width="151" height="130" rx="24" fill="#fffcf3" stroke="#d9bb75" stroke-width="2" transform="rotate(-5 855 96)"/>
+<g transform="translate(788 31)" fill="none" stroke="#43302a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d='M70 104c-21-16-37-15-57-13V29c25-2 41-1 57 13 16-14 32-15 57-13v62c-20-2-36-3-57 13zm0-62v62' fill='#f2ab8d'/><path d='M84 58h25M84 70h19M27 66h9l5-9 5 17 5-12 5 4h5'/></g>
+<path d="M756 58v20m-10-10h20m183 63v18m-9-9h18" stroke="#ac4633" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

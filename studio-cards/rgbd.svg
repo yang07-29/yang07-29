@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="title">
+<title id="title">RGB-D Odometry</title>
+<rect x="3" y="3" width="994" height="189" rx="7" fill="#eef2f9" stroke="#436388" stroke-width="4"/>
+<rect x="16" y="16" width="968" height="163" rx="15" fill="none" stroke="#a4b6d1" stroke-width="2" stroke-dasharray="0"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="52" fill="#2e4b71" font-size="20" letter-spacing="2" font-weight="700">04 / 3D VISION</text>
+<text x="40" y="107" fill="#35271f" font-size="48" font-weight="750">RGB-D Odometry</text>
+<rect x="42" y="126" width="430" height="33" rx="16" fill="#dce7f4"/>
+<text x="58" y="150" fill="#2e4b71" font-size="20" letter-spacing="1.1" font-weight="700">OPEN THE REPOSITORY  &#x2197;</text>
+</g>
+<g stroke="#436388" fill="none" opacity=".45" stroke-width="2"><path d="M665 123l23-31 19 10 27-28 19 12"/><circle cx="665" cy="123" r="4"/><circle cx="688" cy="92" r="4"/><circle cx="734" cy="74" r="4"/></g>
+<rect x="780" y="31" width="151" height="130" rx="24" fill="#fffcf3" stroke="#a4b6d1" stroke-width="2" transform="rotate(-5 855 96)"/>
+<g transform="translate(788 31)" fill="none" stroke="#43302a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d='m26 49 43-28 44 25-43 26zm0 0v44l44 25 43-23V46M70 72v46' fill='#f2ab8d'/><circle cx='23' cy='22' r='4' fill='#d75e45'/><circle cx='108' cy='20' r='4' fill='#d75e45'/><circle cx='122' cy='67' r='4' fill='#d75e45'/></g>
+<path d="M756 58v20m-10-10h20m183 63v18m-9-9h18" stroke="#ac4633" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

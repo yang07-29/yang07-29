@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="title">
+<title id="title">PyTorch Notes</title>
+<rect x="3" y="3" width="994" height="189" rx="13" fill="#fff0e6" stroke="#a65d43" stroke-width="4"/>
+<rect x="16" y="16" width="968" height="163" rx="15" fill="none" stroke="#dfaa95" stroke-width="2" stroke-dasharray="5 4"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="52" fill="#6e3c29" font-size="20" letter-spacing="2" font-weight="700">06 / STUDY NOTES</text>
+<text x="40" y="107" fill="#35271f" font-size="48" font-weight="750">PyTorch Notes</text>
+<rect x="42" y="126" width="430" height="33" rx="16" fill="#f3d9c9"/>
+<text x="58" y="150" fill="#6e3c29" font-size="20" letter-spacing="1.1" font-weight="700">BROWSE THE NOTES  &#x2197;</text>
+</g>
+<g fill="none" opacity=".46" stroke="#a65d43" stroke-width="3"><path d="m690 80-16 16 16 16m42-32 16 16-16 16m-13-40-17 48"/><path d="M664 130h91" stroke="#dfaa95"/></g>
+<rect x="780" y="31" width="151" height="130" rx="24" fill="#fffcf3" stroke="#dfaa95" stroke-width="2" transform="rotate(-5 855 96)"/>
+<g transform="translate(788 31)" fill="none" stroke="#43302a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><rect x='24' y='18' width='90' height='94' rx='9' fill='#f2ab8d'/><path d='M24 86h90M44 47l-12 11 12 11m48-22 13 11-13 11M77 43 62 75M40 100h45'/></g>
+<path d="M756 58v20m-10-10h20m183 63v18m-9-9h18" stroke="#ac4633" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

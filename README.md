@@ -1,29 +1,51 @@
-<img src="studio.svg" width="100%" alt="Yang's Audio Studio · 米白橙红录音棚，手绘耳机和磁带">
+<img src="studio.svg" width="100%" alt="Yang’s Audio Studio，米白橙红横幅与手绘耳机、磁带">
 
 # 你好，我是 Yang 👋
 
-我在做语音识别和音频增强。我喜欢把抽象的指标和一段具体的声音放在一起看：键盘声压下去了没有？人声有没有变薄？热词纠正了一个字，又会不会顺手改坏另一个词？
+> 我在做语音识别和语音增强实验。降噪时，我想知道键盘声有没有压下去、人声有没有变薄；加热词时，我会看改对了哪些字，又误加了哪些词。
 
-[主打作品](#主打作品) · [其他项目](#其他项目) · [学习记录](#学习记录)
+[往下看项目和学习记录 ↓](#项目与学习记录)
 
-## 主打作品
+## 项目与学习记录
 
-**🎧 01 / GTCRN · 轻量级语音增强**  
-从推理对齐到试听与结果复核，比较键盘、风扇和干净人声。保留「该增强」的例子，也保留「不处理反而更好」的例子。  
-[打开试听台](https://yang07-29.github.io/gtcrn-portfolio/) · [查看公开展示仓库](https://github.com/yang07-29/gtcrn-portfolio)
+<img src="studio-cards/shelf.svg" width="100%" alt="项目与学习记录，Studio Sessions">
 
-**🎙️ 02 / Zipformer · 中文流式语音识别**  
-围绕一个实际问题：什么时候值得为了一个候选热词多解码一次？用转写案例对照纠正、误伤和额外计算。  
-[看公开案例和流程图](https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/zipformer/lesson.md)
+<a href="https://yang07-29.github.io/gtcrn-portfolio/"><img src="studio-cards/gtcrn.svg" width="100%" alt="GTCRN，轻量级语音增强，点击查看"></a>
 
-## 其他项目
+**轻量级语音增强** · 同一句话，分别听键盘声、风扇声和干净人声的增强前后。把试听和波形、评测放在一起，也记录旁路反而更好的场景。
 
-- **📼 Conv-TasNet · 双人语音分离**：用小实验解释分离结果为什么会交换通道，以及分得准与保持说话人顺序有什么区别。[看公开讲解](https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/convtasnet/lesson.md)
-- **🧩 RGB-D 里程计与点云配准**：从深度图反投影、ICP 到轨迹误差，对照不同实现。[看代码和验证记录](https://github.com/yang07-29/RGB-D)
+[查看试听与结果 ↗](https://yang07-29.github.io/gtcrn-portfolio/)
 
-## 学习记录
+<a href="https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/zipformer/lesson.md"><img src="studio-cards/zipformer.svg" width="100%" alt="Zipformer，中文流式语音识别，点击查看"></a>
 
-- **[音频与语音算法学习站](https://yang07-29.github.io/yang-audio/)**：从波形、频谱到项目讲解和可视化实验。
-- **[《动手学深度学习》PyTorch 笔记](https://github.com/yang07-29/d2l-review-notes)**：公式推导、张量形状和可运行的小练习。
+**中文流式语音识别** · 比较不开热词、候选筛选和二遍解码。逐句检查哪些字被纠正、哪些词被误加，以及第二遍多花了多少计算。
 
-<sub>这里只放已公开的展示、讲解和代码入口。GTCRN、Zipformer 与 Conv-TasNet 使用已有架构，项目重点是复现、实验和工程验证。</sub>
+[查看项目讲解 ↗](https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/zipformer/lesson.md)
+
+<a href="https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/convtasnet/lesson.md"><img src="studio-cards/tasnet.svg" width="100%" alt="Conv-TasNet，双人语音分离，点击查看"></a>
+
+**双人语音分离** · 用同一对语音做混音和分离对照，解释为什么输出通道会互换，以及分离指标好为什么不等于说话人顺序稳定。
+
+[查看项目讲解 ↗](https://github.com/yang07-29/yang-audio/blob/main/tutorial/projects/convtasnet/lesson.md)
+
+<a href="https://github.com/yang07-29/RGB-D"><img src="studio-cards/rgbd.svg" width="100%" alt="RGB-D Odometry，里程计与点云配准，点击查看"></a>
+
+**里程计与点云配准** · 把 RGB-D 帧变成点云，用 ICP 对齐后串成相机轨迹。对比不同实现的轨迹误差、延迟与内存占用。
+
+[查看代码和验证记录 ↗](https://github.com/yang07-29/RGB-D)
+
+<a href="https://yang07-29.github.io/yang-audio/"><img src="studio-cards/audio-notes.svg" width="100%" alt="Audio Learning Lab，音频与语音算法学习站，点击查看"></a>
+
+**音频与语音算法学习站** · 从采样、波形和频谱学起，再走到语音增强、分离和识别。配有中文视频、可视化实验和项目讲解。
+
+[查看学习站 ↗](https://yang07-29.github.io/yang-audio/)
+
+<a href="https://github.com/yang07-29/d2l-review-notes"><img src="studio-cards/d2l.svg" width="100%" alt="PyTorch Notes，《动手学深度学习》笔记，点击查看"></a>
+
+**《动手学深度学习》笔记** · 用张量形状、几行可运行的 PyTorch 和小算例拆解注意力、Transformer 与 BERT，按章节配自测。
+
+[查看笔记和练习 ↗](https://github.com/yang07-29/d2l-review-notes)
+
+<img src="studio-cards/footer.svg" width="100%" alt="Build, listen, compare">
+
+<sub>这里只放公开的展示、讲解和代码入口。GTCRN、Zipformer 与 Conv-TasNet 使用已有架构，项目重点是复现、实验和工程验证。</sub>

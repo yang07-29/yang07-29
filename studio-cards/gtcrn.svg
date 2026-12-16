@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="title">
+<title id="title">GTCRN</title>
+<rect x="3" y="3" width="994" height="189" rx="22" fill="#fff1dc" stroke="#b54c37" stroke-width="4"/>
+<rect x="16" y="16" width="968" height="163" rx="15" fill="none" stroke="#e99d7e" stroke-width="2" stroke-dasharray="3 6"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="52" fill="#712b20" font-size="20" letter-spacing="2" font-weight="700">01 / SPEECH ENHANCEMENT</text>
+<text x="40" y="107" fill="#35271f" font-size="48" font-weight="750">GTCRN</text>
+<rect x="42" y="126" width="430" height="33" rx="16" fill="#f9d6c2"/>
+<text x="58" y="150" fill="#712b20" font-size="20" letter-spacing="1.1" font-weight="700">LISTEN TO THE DEMO  &#x2197;</text>
+</g>
+<path d="M665 99h19l7-13 7 25 8-38 9 54 9-36 7 18h19" fill="none" stroke="#b54c37" stroke-width="3" opacity=".65"/>
+<rect x="780" y="31" width="151" height="130" rx="24" fill="#fffcf3" stroke="#e99d7e" stroke-width="2" transform="rotate(-5 855 96)"/>
+<g transform="translate(788 31)" fill="none" stroke="#43302a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d='M23 66C17 4 123 4 117 66M32 61C30 20 107 16 108 61M116 96q-6 19-25 17'/><rect x='14' y='61' width='23' height='34' rx='8' fill='#d75e45'/><rect x='104' y='59' width='23' height='34' rx='8' fill='#d75e45'/></g>
+<path d="M756 58v20m-10-10h20m183 63v18m-9-9h18" stroke="#ac4633" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

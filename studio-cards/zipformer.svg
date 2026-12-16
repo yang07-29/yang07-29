@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="195" viewBox="0 0 1000 195" role="img" aria-labelledby="title">
+<title id="title">Zipformer</title>
+<rect x="3" y="3" width="994" height="189" rx="11" fill="#f0f6ee" stroke="#3b7669" stroke-width="4"/>
+<rect x="16" y="16" width="968" height="163" rx="15" fill="none" stroke="#a2c2af" stroke-width="2" stroke-dasharray="0"/>
+<g font-family="system-ui,sans-serif">
+<text x="42" y="52" fill="#244e44" font-size="20" letter-spacing="2" font-weight="700">02 / STREAMING ASR</text>
+<text x="40" y="107" fill="#35271f" font-size="48" font-weight="750">Zipformer</text>
+<rect x="42" y="126" width="430" height="33" rx="16" fill="#d8e9de"/>
+<text x="58" y="150" fill="#244e44" font-size="20" letter-spacing="1.1" font-weight="700">READ THE CASE STUDY  &#x2197;</text>
+</g>
+<g stroke="#3b7669" opacity=".45" fill="none" stroke-width="2"><path d="M669 77h88m-88 16h69m-69 16h79m-79 16h49"/><circle cx="663" cy="77" r="2"/><circle cx="663" cy="93" r="2"/></g>
+<rect x="780" y="31" width="151" height="130" rx="24" fill="#fffcf3" stroke="#a2c2af" stroke-width="2" transform="rotate(-5 855 96)"/>
+<g transform="translate(788 31)" fill="none" stroke="#43302a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><rect x='51' y='12' width='38' height='69' rx='19' fill='#f2ab8d'/><path d='M39 57v9a31 31 0 0 0 62 0v-9M70 98v18m-22 0h44M54 38h11m-11 10h11m10-10h11m-11 10h11'/></g>
+<path d="M756 58v20m-10-10h20m183 63v18m-9-9h18" stroke="#ac4633" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
