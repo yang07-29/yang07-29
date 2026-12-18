@@ -1,4 +1,4 @@
-<img src="studio.svg" width="100%" alt="Yang’s Audio Studio，米白橙红横幅与手绘耳机、磁带">
+<img src="studio.svg" width="100%" alt="Yang’s Portfolio，米白橙红横幅与手绘代码、研究笔记">
 
 # 你好，我是 Yang 👋
 
@@ -8,7 +8,7 @@
 
 ## 项目与学习记录
 
-<img src="studio-cards/shelf.svg" width="100%" alt="项目与学习记录，Studio Sessions">
+<img src="studio-cards/shelf.svg" width="100%" alt="项目与学习记录">
 
 <a href="https://yang07-29.github.io/gtcrn-portfolio/"><img src="studio-cards/gtcrn.svg" width="100%" alt="GTCRN，轻量级语音增强，点击查看"></a>
 
@@ -46,6 +46,6 @@
 
 [查看笔记和练习 ↗](https://github.com/yang07-29/d2l-review-notes)
 
-<img src="studio-cards/footer.svg" width="100%" alt="Build, listen, compare">
+<img src="studio-cards/footer.svg" width="100%" alt="Build, test, document">
 
 <sub>这里只放公开的展示、讲解和代码入口。GTCRN、Zipformer 与 Conv-TasNet 使用已有架构，项目重点是复现、实验和工程验证。</sub>
