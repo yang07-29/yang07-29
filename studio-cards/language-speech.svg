@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="name description">
+  <title id="name">Yang · Language models and speech</title>
+  <desc id="description">A speech waveform branches into the possible next words of a sentence. A single orange path carries the selected token.</desc>
+  <defs>
+    <clipPath id="paper"><rect width="1200" height="324" rx="22"/></clipPath>
+    <pattern id="grid" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#b8c8c4" opacity=".65"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#e8ede8" stop-opacity="0"/><stop offset=".65" stop-color="#e8ede8"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#paper)">
+    <rect width="1200" height="324" fill="#f6f2e9"/>
+    <rect x="390" width="810" height="324" fill="url(#fade)"/>
+    <rect x="550" width="650" height="324" fill="url(#grid)"/>
+    <path d="M52 49h31" stroke="#d66033" stroke-width="5"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#193e43">
+      <text x="98" y="55" font-size="17" font-weight="700" letter-spacing="3">FIELD NOTES</text>
+      <text x="48" y="203" font-family="Georgia, 'Times New Roman', serif" font-size="164" letter-spacing="-9" font-weight="bold">Yang<tspan fill="#ce542c">.</tspan></text>
+      <text x="56" y="279" font-size="26" font-weight="600" letter-spacing=".2">Language models <tspan fill="#ca5227">/</tspan> Speech</text>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <path d="M507 163H729" stroke="#82a4a1" stroke-width="2"/>
+      <path d="M517 157v12m11-20v28m11-20v12m11-35v58m11-79v100m11-70v40m11-31v22m11-48v74m11-113v152m11-187v222m11-189v156m11-127v98m11-70v42m11-51v60m11-77v94m11-75v56m11-41v26m11-18v10" stroke="#24615e" stroke-width="6"/>
+      <path d="M743 163C808 163 787 69 861 69H917M743 163C808 163 787 257 861 257H917" stroke="#7a9c97" stroke-width="3"/>
+      <path d="M924 69C972 69 986 36 1030 36H1095M924 69C979 69 971 105 1030 105H1095M924 257C977 257 978 286 1030 286H1095M924 257C968 257 984 222 1030 222H1095" stroke="#99b3ab" stroke-width="2.5"/>
+      <path d="M713 163H1086" stroke="#d75b30" stroke-width="6"/>
+    </g>
+    <g fill="#f6f2e9" stroke="#4f7a73" stroke-width="3">
+      <rect x="852" y="50" width="74" height="38" rx="9"/>
+      <rect x="852" y="238" width="74" height="38" rx="9"/>
+      <rect x="1070" y="25" width="52" height="22" rx="6"/>
+      <rect x="1070" y="94" width="52" height="22" rx="6"/>
+      <rect x="1070" y="211" width="52" height="22" rx="6"/>
+      <rect x="1070" y="275" width="52" height="22" rx="6"/>
+    </g>
+    <g fill="#1c4849">
+      <circle cx="745" cy="163" r="17"/><rect x="850" y="143" width="78" height="40" rx="9"/>
+    </g>
+    <path d="M870 163h38" stroke="#ffdcaf" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1053" y="139" width="88" height="48" rx="10" fill="#ce542c"/>
+    <path d="m1083 162 10 10 17-19" fill="none" stroke="#fff5dc" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
